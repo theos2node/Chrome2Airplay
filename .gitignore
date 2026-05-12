@@ -1,0 +1,8 @@
+.DS_Store
+NativeHost/.build/
+dist/
+*.zip
+*.log
+.venv/
+node_modules/
+

@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Chrome2Airplay",
+  "description": "Open the active Chrome tab in a local macOS AirPlay helper.",
+  "version": "0.1.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxpXJJoSJ+nFotJkQXX5vZ7EBBz9jzLs/WbIGe9jEmxuRwqmcuAvUYuG6879YKPEYz3QoUSuHnJ0rNsjxlpBSqnOazxqYyekblAoyaCvRZ1SJ0EDnfx6ANwxFx8T6T28fKx4SNyrjalgM4fc/hpqcPJdqiNfcQ3ncEJHkKADzsWUdYKES9OkpOc37hgfpSHGx1zR+pUVkE8tHBpKIMVw7xhrUl8a6lIO32K3fTrL+OswDgBVtB7glUKJECohA/Ss+iceFwtyY9NNHR1X3qr9qRGnat99IM0zWkKt3kiLy7O1f9EtR2Y1UEY/dAGnphf9zor1yUDnb1O3xOZOGpJ/aZQIDAQAB",
+  "permissions": ["activeTab", "nativeMessaging", "scripting", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_title": "Open in AirPlay helper"
+  },
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "commands": {
+    "send-to-airplay": {
+      "suggested_key": {
+        "default": "Alt+Shift+A",
+        "mac": "Alt+Shift+A"
+      },
+      "description": "Send current tab to AirPlay helper"
+    }
+  }
+}
